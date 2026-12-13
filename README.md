@@ -1,4 +1,3 @@
-[CardManageSystem.md](https://github.com/user-attachments/files/36278272/CardManageSystem.md)
 # CardManageSystem## 校园卡业务管理系统
 
 **个人角色：**卡业务员角色
